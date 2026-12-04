@@ -377,6 +377,11 @@ Enterprise-grade testing platforms with advanced features.
   - Performance analysis
   - Root cause analysis
 
+- [Bot Lookout](https://botlookout.com/?utm_source=github-chaosync&utm_medium=github&utm_campaign=botlookout) - External testing of customer support AI agents from the outside, with ordinary customer questions checked against the company's own help pages.
+  - Free first check
+  - Wrong answers shown next to the page that says otherwise
+  - Weekly fixes and re-tests
+
 ### Language-Specific Tools
 
 Testing tools tailored for specific programming languages.
