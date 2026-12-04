@@ -655,10 +655,10 @@ Environments that change and adapt during testing.
 - [PettingZoo](https://pettingzoo.farama.org/) - Multi-agent RL environments
 - [Meta-World](https://meta-world.github.io/) - Benchmark for multi-task RL
 - [RLlib](https://docs.ray.io/en/latest/rllib/index.html) - Scalable RL with dynamic environments
-- [Firedrill](https://docs.firedrill.run/) - Hosted AI agent simulations with optional stateful synthetic dependencies and retained evidence.
-  - Snapshot, restore and modeled time for synthetic Tool state
-  - Customer-owned target execution through CLI or native SDKs
-  - Optional semantic scoring and exact checks
+- [Firedrill](https://firedrill.run) - Simulation platform for AI agents. Run any agent against simulated apps, data and people, and see what it did, what went wrong and why.
+  - Simulated apps such as Slack, Stripe, Gmail and GitHub that keep state between calls
+  - Hard cases on demand: duplicate records, missing data, failing tools
+  - Run from the CLI or the remote MCP server, or try a live world without signing up
 
 ### Game-Based Environments
 
