@@ -429,6 +429,10 @@ Specialized tools for testing different categories of AI agents.
   - Multi-accent and noise condition testing
   - Real and synthetic speech evaluation
   - Comprehensive metrics for voice agents
+- [TestMu AI Agent Testing](https://www.testmuai.com/agent-testing/) - Commercial platform that tests chat, voice and phone agents with simulated conversations
+  - Simulated callers over web audio and real phone calls
+  - 200+ voices, 50+ accents and background noise presets
+  - Scores for latency, transcription accuracy and task completion
 
 #### Autonomous Agent Testing
 - [WebArena](https://webarena.dev/) - Realistic web environment for autonomous agents
