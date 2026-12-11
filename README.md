@@ -429,6 +429,10 @@ Specialized tools for testing different categories of AI agents.
   - Multi-accent and noise condition testing
   - Real and synthetic speech evaluation
   - Comprehensive metrics for voice agents
+- [TestMu AI Venus](https://www.testmuai.com/venus/) - Research text-to-speech model for simulated callers in voice agent tests
+  - Sets the caller's voice, accent and emotion in one request
+  - In-speech sounds such as a breath or a laugh, to test turn detection
+  - Benchmarked against nine open-weight TTS models; not yet publicly available
 
 #### Autonomous Agent Testing
 - [WebArena](https://webarena.dev/) - Realistic web environment for autonomous agents
