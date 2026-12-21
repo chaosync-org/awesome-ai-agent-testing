@@ -398,6 +398,7 @@ Testing tools tailored for specific programming languages.
 - [Jest-Agents](https://github.com/example/jest-agents) - Jest extension for agent testing.
 - [Agent-Testing-Library](https://github.com/example/agent-testing-library) - Testing utilities for JS agents.
 - [Cypress-AI](https://github.com/example/cypress-ai) - E2E testing for web-based agents.
+- [Agent Inspecto](https://github.com/dankezo/agent-inspecto) - Browser extension and MCP bridge for inspecting a live page DOM, console, network, and accessibility tree from an AI agent.
 
 #### Java
 - [JUnit-Agents](https://github.com/example/junit-agents) - JUnit extensions for agent testing.
