@@ -417,6 +417,7 @@ Specialized frameworks for testing multi-agent systems.
 Specialized tools for testing different categories of AI agents.
 
 #### Conversational Agent Testing
+- [TurnTune](https://turntune.kzahiri.workers.dev/false-confirmations) - Scripted tests for voice agents confirming bookings before a successful calendar write
 - [Botium](https://www.botium.ai/) - Open-source testing framework for chatbots and voice assistants
   - Automated dialogue flow testing
   - Multi-channel support (web, voice, messaging)
