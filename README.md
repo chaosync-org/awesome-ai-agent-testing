@@ -457,6 +457,10 @@ Specialized tools for testing different categories of AI agents.
   - API call sequence validation
   - Domain-specific tool testing
   - Human-annotated test cases
+- [One Byte Apart](https://github.com/Balanov/one-byte-apart) - Regression test for tool output truncation in AI coding agents; feeds the same command two different outcomes and compares what the agent sends or saves.
+  - No LLM judge, no API key and no npm dependencies
+  - Covers a real CLI round trip and a one-byte boundary in the OpenCode recent-history renderer
+  - Offline CLI and an interactive browser demo
 
 #### Domain-Specific Agent Testing
 - [HealthBench](https://github.com/microsoft/HealthBench) - Medical AI agent evaluation
