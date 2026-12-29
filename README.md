@@ -1188,6 +1188,7 @@ Tools for monitoring and observing agent behavior in production.
   - Bias metrics tracking
   - LLM evaluation hub
 
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Group recorded agent steps into a mission manifest and compare observations across repeated n8n runs.
 - [WhyLabs](https://whylabs.ai/) - AI observability platform.
   - Data logging and alerting
   - Model performance monitoring
